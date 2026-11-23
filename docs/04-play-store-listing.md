@@ -60,6 +60,7 @@ BUILT TO BE EASY TO USE
 • Gentle feedback that shows you what to look at again rather than just marking
   you wrong
 • Hints whenever you want one
+• A built-in guide explaining how everything works, with notes for carers
 • Works completely offline, with no account and no sign-up
 
 PRIVACY
@@ -93,7 +94,8 @@ with the clearest:
 5. Find the Mistake with two hazards marked
 6. A results screen with the score ring
 7. The progress screen
-8. The home screen with the text-size toggle switched on, showing large text
+8. The guide screen with the how-to-use points visible
+9. The home screen with the text-size toggle switched on, showing large text
 
 Captured: `store/screenshots/` (1080×2160, regenerate with `node tests/screenshots.js`).
 Do not use 1080×2340: Play rejects screenshots whose long side is over twice the short side.

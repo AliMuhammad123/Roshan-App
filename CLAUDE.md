@@ -24,8 +24,8 @@ Four activities, three graded levels each, twelve levels in total.
 
 `www/index.html` is a **complete, working, self-contained single HTML file**. No build
 step, no dependencies, no network calls. Open it in a browser and all twelve levels play.
-It has a home dashboard, bottom navigation, a progress screen, animated score rings and a
-therapist note on every result screen.
+It has a home dashboard, bottom navigation, a progress screen, an in-app user guide,
+animated score rings and a therapist note on every result screen.
 
 This is **not a prototype to be replaced**. It is the product. Your job is to ship it,
 not to rewrite it.
@@ -44,8 +44,9 @@ if the user asks for more than shipping.
 **Never make medical claims.** Not in the app, not in the store listing, not in
 screenshots. Never say Roshan diagnoses, treats, cures, rehabilitates or improves any
 condition. Say it offers *cognitive practice activities*. This is the single commonest
-reason health-adjacent apps get rejected. The in-app disclaimer on the home screen must
-stay, and the Play Console **Health apps declaration** must be submitted.
+reason health-adjacent apps get rejected. The in-app disclaimer appears on **both** the
+home screen and the Guide screen — keep both — and the Play Console **Health apps
+declaration** must be submitted.
 
 **Target API level 36 or higher.** Since 31 August 2026 Google Play rejects new apps and
 updates that target below Android 16 (API 36). Set `compileSdk 36`, `targetSdk 36`,
@@ -53,9 +54,9 @@ updates that target below Android 16 (API 36). Set `compileSdk 36`, `targetSdk 3
 
 **Keep it offline.** The app must work with no internet. Capacitor bundles the HTML
 inside the APK, which is why it was chosen over a PWA/TWA wrapper. Do not introduce a
-hosted URL, a CDN font fetch that blocks rendering, analytics, or any network call.
-The Google Fonts `<link>` in the file degrades gracefully to a system font stack when
-offline — leave it that way, or self-host the font, but never make rendering depend on it.
+hosted URL, a CDN font fetch, analytics, or any network call. Plus Jakarta Sans is
+already self-hosted in `www/fonts/` under the SIL Open Font License — do not replace that
+with a Google Fonts `<link>`.
 
 **Keep accessibility intact.** This is for stroke patients, many with hemiparesis and
 low vision. Do not replace tap-to-place with drag-and-drop. Do not shrink the 70px row

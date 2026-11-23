@@ -1,5 +1,5 @@
 /**
- * Captures the eight Play Store phone screenshots listed in
+ * Captures the nine Play Store phone screenshots listed in
  * docs/04-play-store-listing.md, from the real app, into ../store/screenshots/.
  *
  * 1080×2160 (360×720 CSS px at 3x). Play rejects screenshots whose long side
@@ -75,10 +75,14 @@ fs.mkdirSync(OUT, { recursive: true });
   await page.evaluate(() => window.scrollTo(0, 0));
   await shot('7-progress');
 
+  await tap('#navbar button[data-nav="s-guide"]');
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await shot('8-guide');
+
   await tap('#navbar button[data-nav="s-home"]');
   await tap('#textToggle');
   await page.evaluate(() => window.scrollTo(0, 0));
-  await shot('8-large-text');
+  await shot('9-large-text');
 
   await browser.close();
 })().catch(e => { console.error(e); process.exit(1); });

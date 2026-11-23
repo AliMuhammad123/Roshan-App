@@ -48,7 +48,7 @@ fill it in, then `npm run aab` (needs Android Studio / SDK 36).
    an **organization** account with a D-U-N-S number, step 5 is skipped.)
 2. Create app → name `Roshan — Daily Living Activities`, App, Free.
 3. Store listing → text from `docs/04-play-store-listing.md`; graphics from `store/`:
-   `icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/1-…8-*.png` in order.
+   `icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/1-…9-*.png` in order.
 4. App content — answers are in `docs/04-play-store-listing.md`:
    privacy policy URL · App access: no login needed · Ads: none · Content rating
    questionnaire · Target audience: 18+ · Data safety: no data collected or shared ·

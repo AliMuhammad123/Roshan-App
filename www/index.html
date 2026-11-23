@@ -12,6 +12,7 @@
 @font-face{ font-family:"Plus Jakarta Sans"; font-style:normal; font-weight:200 800; font-display:swap;
   src:url(fonts/PlusJakartaSans-latin.woff2) format("woff2");
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
 :root{
   --canvas:#F1F2F6; --card:#FFFFFF; --ink:#0D1117; --ink2:#6E7686;
   --violet:#5B3DF5; --violet2:#8B5CF6; --violet-t:#EEEBFF;
@@ -356,6 +357,61 @@ p{ margin:0 0 16px; max-width:34em; }
 .navbar button b{ display:block; font-size:1.25rem; margin-bottom:2px; font-weight:400; }
 .navbar button.sel{ color:var(--violet); }
 
+/* ---------- guide ---------- */
+.guidelink{
+  display:flex; align-items:center; gap:14px; width:100%; text-align:left;
+  background:var(--card); border-radius:var(--r-md); padding:16px 18px; margin-top:14px;
+  box-shadow:var(--sh1); transition:transform .16s cubic-bezier(.2,.8,.3,1), box-shadow .2s;
+}
+.guidelink:active{ transform:scale(.985); }
+.guidelink:hover{ box-shadow:var(--sh2); }
+.guidelink .gi{
+  flex:none; width:44px; height:44px; border-radius:14px; display:grid; place-items:center;
+  font-size:1.2rem; font-weight:800; color:var(--violet); background:var(--violet-t);
+}
+.guidelink .gt{ flex:1; min-width:0; }
+.guidelink .gt b{ display:block; font-weight:800; font-size:1rem; letter-spacing:-.02em; }
+.guidelink .gt span{ display:block; font-size:.81rem; color:var(--ink2); font-weight:600; margin-top:2px; }
+.guidelink .go{ flex:none; color:#C4C8D4; font-weight:800; }
+
+.howto{ display:grid; gap:10px; }
+.how{ display:flex; gap:14px; background:var(--card); border-radius:var(--r-md); padding:15px 17px; box-shadow:var(--sh1); }
+.how .hn{
+  flex:none; width:34px; height:34px; border-radius:11px; display:grid; place-items:center;
+  background:var(--violet); color:#fff; font-weight:800; font-size:.9rem;
+}
+.how .ht{ flex:1; min-width:0; }
+.how b{ display:block; font-size:.96rem; font-weight:800; letter-spacing:-.02em; }
+.how span{ display:block; font-size:.84rem; color:var(--ink2); font-weight:600; margin-top:2px; }
+
+.gact{ display:flex; gap:14px; background:var(--card); border-radius:var(--r-md); padding:15px 17px; box-shadow:var(--sh1); margin-bottom:10px; }
+.gact .glyph{ flex:none; width:44px; height:44px; border-radius:14px; display:grid; place-items:center; font-size:1.35rem; background:var(--canvas); }
+.gact .gt{ flex:1; min-width:0; }
+.gact b{ display:block; font-size:.97rem; font-weight:800; letter-spacing:-.02em; }
+.gact .what{ display:block; font-size:.84rem; color:var(--ink2); font-weight:600; margin-top:2px; }
+.gact .load{ display:inline-block; margin-top:8px; font-size:.71rem; font-weight:700; color:var(--violet); background:var(--violet-t); padding:4px 9px; border-radius:999px; }
+
+.gitem{ background:var(--card); border-radius:var(--r-md); box-shadow:var(--sh1); margin-bottom:10px; overflow:hidden; }
+.gq{
+  display:flex; align-items:center; gap:14px; width:100%; text-align:left;
+  padding:16px 18px; min-height:66px; font-weight:800; font-size:.97rem; letter-spacing:-.02em;
+}
+.gq .gi{ flex:none; width:38px; height:38px; border-radius:12px; display:grid; place-items:center; font-size:1.1rem; background:var(--violet-t); }
+.gq .gt{ flex:1; min-width:0; }
+.gq .gc{ flex:none; color:#C4C8D4; font-weight:800; transition:transform .25s cubic-bezier(.2,.8,.3,1); }
+.gitem.open .gq .gc{ transform:rotate(90deg); }
+.ga{ display:none; padding:2px 18px 18px; font-size:.89rem; font-weight:600; color:var(--ink2); }
+.gitem.open .ga{ display:block; animation:pop .28s cubic-bezier(.2,.9,.3,1); }
+.ga p{ margin:0 0 12px; max-width:none; }
+.ga p:last-child{ margin-bottom:0; }
+.ga b{ color:var(--ink); font-weight:800; }
+.ga ul{ margin:0 0 12px; }
+.ga ul:last-child{ margin-bottom:0; }
+.ga li{ position:relative; padding-left:22px; margin-bottom:9px; }
+.ga li:last-child{ margin-bottom:0; }
+.ga li::before{ content:""; position:absolute; left:4px; top:.58em; width:7px; height:7px; border-radius:50%; background:var(--violet); }
+.ga .flagbox{ background:var(--amber-t); color:#8A5000; border-radius:var(--r-sm); padding:12px 14px; font-weight:700; font-size:.85rem; margin:0; }
+
 .disclaimer{
   margin-top:24px; background:var(--card); border-radius:var(--r-md);
   padding:16px 18px; box-shadow:var(--sh1);
@@ -394,6 +450,15 @@ p{ margin:0 0 16px; max-width:34em; }
 
       <p class="eyebrow">Choose an activity</p>
       <div class="acts" id="actGrid"></div>
+
+      <button class="guidelink" data-nav="s-guide">
+        <span class="gi" aria-hidden="true">?</span>
+        <span class="gt">
+          <b>New here?</b>
+          <span>How Roshan works, plus notes for carers and therapists</span>
+        </span>
+        <span class="go" aria-hidden="true">›</span>
+      </button>
 
       <div class="disclaimer">
         <b>Please read</b>
@@ -483,11 +548,117 @@ p{ margin:0 0 16px; max-width:34em; }
       </div>
     </section>
 
+    <!-- ============ GUIDE ============ -->
+    <section class="screen" id="s-guide">
+      <h1>How to use Roshan</h1>
+      <p class="lede" style="margin-bottom:22px">A short guide for anyone using the app, and for the people helping them.</p>
+
+      <p class="eyebrow">Five things worth knowing</p>
+      <div class="howto">
+        <div class="how">
+          <span class="hn">1</span>
+          <span class="ht"><b>Tap, never drag</b><span>Everything is done by tapping. You never have to drag, swipe, or hold anything down.</span></span>
+        </div>
+        <div class="how">
+          <span class="hn">2</span>
+          <span class="ht"><b>Take as long as you like</b><span>Nothing here is timed. There is no clock counting down and no penalty for going slowly.</span></span>
+        </div>
+        <div class="how">
+          <span class="hn">3</span>
+          <span class="ht"><b>Ask for a hint</b><span>Tap Hint whenever you are unsure. It is there to be used, not saved for emergencies.</span></span>
+        </div>
+        <div class="how">
+          <span class="hn">4</span>
+          <span class="ht"><b>Start again whenever you want</b><span>Tap Start over to clear your answer and begin the task fresh.</span></span>
+        </div>
+        <div class="how">
+          <span class="hn">5</span>
+          <span class="ht"><b>Make the text bigger</b><span>Tap Aa at the top of any screen for larger text. Tap it again to go back.</span></span>
+        </div>
+      </div>
+
+      <p class="eyebrow" style="margin-top:26px">The four activities</p>
+      <div id="guideActs"></div>
+
+      <p class="eyebrow" style="margin-top:26px">More</p>
+
+      <div class="gitem">
+        <button class="gq"><span class="gi" aria-hidden="true">🎯</span><span class="gt">How the score works</span><span class="gc" aria-hidden="true">›</span></button>
+        <div class="ga">
+          <p>Every task is scored out of 100 when you finish it.</p>
+          <ul>
+            <li>The score comes from how much you had right the <b>first</b> time you tapped Check.</li>
+            <li>Each hint you use takes five points off.</li>
+            <li>Correcting a mistake and checking again does <b>not</b> lower your score any further. Fixing your own answer is a good thing, and the app treats it that way.</li>
+          </ul>
+          <p>The number is there so you and your therapist can see change over time. It is not an exam and nobody is marking you.</p>
+        </div>
+      </div>
+
+      <div class="gitem">
+        <button class="gq"><span class="gi" aria-hidden="true">✅</span><span class="gt">If you get something wrong</span><span class="gc" aria-hidden="true">›</span></button>
+        <div class="ga">
+          <p>Roshan never simply tells you that you are wrong.</p>
+          <ul>
+            <li>Anything <b>green</b> is in the right place. Leave it alone.</li>
+            <li>Anything <b>red</b> needs moving. Tap it to take it out and try it somewhere else.</li>
+            <li>Amber marks something you still need, or something safe you marked by mistake.</li>
+          </ul>
+          <p>You can fix your answer and check it again as many times as you like. Working it out step by step is the whole point of the exercise.</p>
+        </div>
+      </div>
+
+      <div class="gitem">
+        <button class="gq"><span class="gi" aria-hidden="true">👥</span><span class="gt">For family and carers</span><span class="gc" aria-hidden="true">›</span></button>
+        <div class="ga">
+          <p>If you are sitting with someone while they use Roshan:</p>
+          <ul>
+            <li><b>Let them hold the phone.</b> Doing the tapping is part of the exercise.</li>
+            <li><b>Point them to the Hint button instead of giving the answer.</b> Reaching it themselves is worth far more than getting it right quickly.</li>
+            <li><b>Let silences run.</b> A long pause is usually thinking, not being stuck.</li>
+            <li><b>Stop while it is still going well.</b> Ten to fifteen minutes is a good session. Tiredness makes everything look worse than it is.</li>
+            <li><b>Drop a level if one feels frustrating.</b> An easier level done comfortably beats a hard one done miserably.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gitem">
+        <button class="gq"><span class="gi" aria-hidden="true">📋</span><span class="gt">For therapists</span><span class="gc" aria-hidden="true">›</span></button>
+        <div class="ga">
+          <p>Each activity has three graded levels. Difficulty rises through <b>cognitive demand</b> — more items, longer sequences, more distractors, more planning — and never through smaller text, busier screens or time pressure.</p>
+          <ul>
+            <li>Every result screen ends with a <b>note interpreting independence</b>, not the score: cues used, attempts taken, and whether to grade up or down.</li>
+            <li>Grade down the <b>number of items</b> before grading down the level.</li>
+            <li>The <b>Progress</b> tab aggregates the cognitive domains touched across the whole session.</li>
+            <li>Time taken is recorded and shown to you, but is never used against the patient during a task.</li>
+          </ul>
+          <p class="flagbox">Scores are kept only until the app is closed. Write down or photograph the therapist note before you close Roshan.</p>
+        </div>
+      </div>
+
+      <div class="gitem">
+        <button class="gq"><span class="gi" aria-hidden="true">💬</span><span class="gt">Common questions</span><span class="gc" aria-hidden="true">›</span></button>
+        <div class="ga">
+          <p><b>Does it need the internet?</b> No. Roshan works completely offline, everywhere.</p>
+          <p><b>Does it save my scores?</b> Not yet. Your scores stay until you close the app, then they clear.</p>
+          <p><b>Is any of my information collected?</b> None at all. There is no account, no sign-up, no adverts and nothing is sent anywhere.</p>
+          <p><b>Do I have to do them in order?</b> No. Any activity, any level, any time.</p>
+          <p><b>Who is it for?</b> It was designed with occupational therapy students for older adults recovering from stroke, but anyone is welcome to use it.</p>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <b>Please read</b>
+        Roshan offers cognitive practice activities for general wellbeing. It does not diagnose, treat or cure any condition, and it is not a substitute for assessment and treatment by a qualified occupational therapist or doctor.
+      </div>
+    </section>
+
   </main>
 
   <nav class="navbar on" id="navbar">
     <button data-nav="s-home" class="sel"><b>◉</b>Activities</button>
     <button data-nav="s-progress"><b>◎</b>Progress</button>
+    <button data-nav="s-guide"><b>?</b>Guide</button>
   </nav>
 </div>
 
@@ -867,13 +1038,14 @@ const esc = t => String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>
 
 function show(id){
   $$(".screen").forEach(s => s.classList.toggle("on", s.id === id));
-  const navScreens = ["s-home","s-progress"];
+  const navScreens = ["s-home","s-progress","s-guide"];
   $("#navbar").classList.toggle("on", navScreens.includes(id));
   $$("#navbar button").forEach(b => b.classList.toggle("sel", b.dataset.nav === id));
   $("#backBtn").style.display = navScreens.includes(id) ? "none" : "grid";
   $("#barTitle").textContent = navScreens.includes(id) ? "Roshan" : act().name;
   if (id === "s-progress") renderProgress();
   if (id === "s-home") renderHome();
+  if (id === "s-guide") renderGuide();
   try { window.scrollTo(0,0); } catch(e){}
 }
 
@@ -1525,6 +1697,23 @@ function finish(){
 }
 
 /* =========================================================
+   GUIDE
+   ========================================================= */
+
+function renderGuide(){
+  /* Built from ACT so the guide can never drift from the real content. */
+  $("#guideActs").innerHTML = ORDER.map(id => {
+    const a = ACT[id];
+    return '<div class="gact">' +
+      '<span class="glyph" aria-hidden="true">' + a.glyph + '</span>' +
+      '<span class="gt"><b>' + a.name + '</b>' +
+      '<span class="what">' + a.blurb + '</span>' +
+      '<span class="load">' + a.levels.length + ' levels</span></span>' +
+    '</div>';
+  }).join("");
+}
+
+/* =========================================================
    PROGRESS
    ========================================================= */
 
@@ -1573,7 +1762,15 @@ function renderProgress(){
    ========================================================= */
 
 $$("[data-go]").forEach(b => b.addEventListener("click", () => show(b.dataset.go)));
-$$("#navbar button").forEach(b => b.addEventListener("click", () => show(b.dataset.nav)));
+$$("[data-nav]").forEach(b => b.addEventListener("click", () => show(b.dataset.nav)));
+
+/* Guide accordion. Opening one section closes the others, so the screen
+   never becomes a wall of text on a small phone. */
+$$(".gitem .gq").forEach(q => q.addEventListener("click", () => {
+  const item = q.parentElement, wasOpen = item.classList.contains("open");
+  $$(".gitem").forEach(i => i.classList.remove("open"));
+  if (!wasOpen) item.classList.add("open");
+}));
 
 $("#backBtn").addEventListener("click", () => {
   const cur = $(".screen.on").id;

@@ -132,6 +132,35 @@ const PLAYTHROUGH = {
   else if ($$('#progList .sc.none').length !== 0) fail('an activity has no recorded score');
   else pass('progress screen records all four activities');
 
+  /* Guide: reachable from the home screen, lists every activity, accordion works. */
+  click($('#navbar button[data-nav="s-home"]'));
+  click($('.guidelink'));
+  if (screen() !== 's-guide') fail('home-screen guide link does not open the guide');
+  else pass('guide opens from the home screen');
+
+  if ($$('#guideActs .gact').length !== 4) fail('guide does not list all four activities');
+  else pass('guide lists all four activities');
+
+  if ($$('.howto .how').length < 5) fail('guide is missing the how-to-use points');
+  else pass('guide shows the how-to-use points');
+
+  const firstItem = $('.gitem');
+  click(firstItem.querySelector('.gq'));
+  if (!firstItem.classList.contains('open')) fail('guide accordion does not open');
+  else pass('guide accordion opens');
+
+  click($$('.gitem')[1].querySelector('.gq'));
+  if (firstItem.classList.contains('open')) fail('opening one guide section should close the others');
+  else pass('guide accordion closes the previously open section');
+
+  click($$('.gitem')[1].querySelector('.gq'));
+  if ($$('.gitem.open').length !== 0) fail('guide accordion does not close on a second tap');
+  else pass('guide accordion closes on a second tap');
+
+  /* The disclaimer is a Play Store requirement — it must exist on home and in the guide. */
+  if ($$('.disclaimer').length < 2) fail('the medical disclaimer is missing from home or the guide');
+  else pass('medical disclaimer present on home and in the guide');
+
   /* Accessibility affordance that must never be removed. */
   click($('#textToggle'));
   if (D.documentElement.getAttribute('data-text') !== 'large') fail('text-size toggle is broken');
