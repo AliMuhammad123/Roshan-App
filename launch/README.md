@@ -5,7 +5,8 @@ order. `RELEASE.md` is the short version; these are the working files.
 
 | File | What it's for |
 |---|---|
-| `keystore-setup.sh` | Creates the signing key on your computer, once |
+| `keystore-setup.ps1` | Creates the signing key — **Windows** |
+| `keystore-setup.sh` | Same thing for macOS or Linux |
 | `play-console.md` | Every Console field, in the order it asks, copy-paste ready |
 | `testers.md` | Recruitment messages, tester tracker, feedback questions |
 
@@ -23,9 +24,22 @@ window. If it loads logged out, that's the URL Play needs.
 
 **3. Create the signing key** · 10 minutes · *only you can do this*
 
+Windows, from the repo root in PowerShell:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File launch\keystore-setup.ps1
+```
+
+macOS or Linux:
+
 ```bash
 bash launch/keystore-setup.sh
 ```
+
+The script finds `keytool` even if it is only bundled inside Android Studio. If
+you would rather not use the command line at all, Android Studio does the same
+job: **Build → Generate Signed App Bundle / APK → Android App Bundle → Create
+new…**, saving as `roshan.keystore` with key alias `roshan`.
 
 Back it up in three places before you carry on. Lose this file and the app can
 never be updated.

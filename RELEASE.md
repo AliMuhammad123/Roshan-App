@@ -17,6 +17,17 @@ Install on any phone (allow "unknown sources"). Good for the midterm demo / What
 
 ## 2. Create the signing key (once, on your own machine)
 
+Use the script — it checks your setup and prints the base64 for you:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File launch\keystore-setup.ps1   # Windows
+```
+```bash
+bash launch/keystore-setup.sh                                        # macOS / Linux
+```
+
+Or by hand:
+
 ```bash
 keytool -genkey -v -keystore roshan.keystore -alias roshan -keyalg RSA -keysize 2048 -validity 10000
 ```
