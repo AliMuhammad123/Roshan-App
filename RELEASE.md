@@ -6,6 +6,10 @@ Everything in the repo is done: Android project, icons, splash, portrait lock, s
 config, CI build, store screenshots, store copy. What's left needs your Google account,
 your money or your keystore, so only you can do it.
 
+> **Working files are in [`launch/`](launch/)** — a keystore script, a copy-paste sheet
+> for every Play Console field, and the tester recruitment pack. Start at
+> [`launch/README.md`](launch/README.md). This page stays as the short overview.
+
 ## 1. Get the APK now (no account needed)
 
 GitHub → Actions → **Android build** → latest run → download `roshan-debug-apk`.
