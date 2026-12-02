@@ -11,11 +11,9 @@ order. `RELEASE.md` is the short version; these are the working files.
 
 ## Order of work
 
-**1. Put a real email in the privacy policy** · 2 minutes · *not done yet*
+**1. Put a real email in the privacy policy** · ✅ done
 
-Open `privacy/index.html`, replace `CONTACT_EMAIL_HERE` with an address the group
-checks. Commit and push. Play shows this publicly, so a project address beats a
-personal one.
+Contact address is Rahimramzan33@gmail.com, live in `privacy/index.html`.
 
 **2. Turn on GitHub Pages** · 5 minutes
 

@@ -41,7 +41,7 @@ fill it in, then `npm run aab` (needs Android Studio / SDK 36).
 
 ## 3. Privacy policy URL
 
-1. Replace `CONTACT_EMAIL_HERE` in `privacy/index.html` with a real address.
+1. Contact address is already set to `Rahimramzan33@gmail.com` in `privacy/index.html`.
 2. Host it publicly. Easiest: GitHub Pages on this repo (Settings → Pages → main / root)
    → `https://alimuhammad123.github.io/Roshan-App/privacy/`. Check it loads logged-out.
 

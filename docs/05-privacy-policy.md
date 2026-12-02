@@ -13,10 +13,8 @@ https://<username>.github.io/<repo>/privacy/
 
 Paste that into the Play Console store listing and into the Data safety section.
 
-**Before publishing, replace `CONTACT_EMAIL_HERE` in `privacy/index.html`** with a real
-address the group monitors. A policy with no working contact is a rejection risk, and
-Play shows the address publicly, so use a project address rather than a personal one if
-the group prefers.
+The contact address is **Rahimramzan33@gmail.com**. If that changes, update it in
+`privacy/index.html` and here, and bump the "Last updated" date in both.
 
 Update the "Last updated" date whenever the policy changes.
 
@@ -26,7 +24,7 @@ Update the "Last updated" date whenever the policy changes.
 
 **Roshan — Privacy Policy**
 
-Last updated: 28 October 2026
+Last updated: 3 December 2026
 
 **The short version.** Roshan does not collect any personal data. There are no accounts,
 no sign-up, no adverts and no analytics. The app works entirely offline.
@@ -57,7 +55,7 @@ third-party trackers. No data is shared with anyone, because no data is collecte
 **Changes to this policy.** If this policy changes, the revised version will be posted
 on this page with a new "Last updated" date.
 
-**Contact.** Questions about this policy can be sent to CONTACT_EMAIL_HERE.
+**Contact.** Questions about this policy can be sent to Rahimramzan33@gmail.com.
 
 **A note on the app's purpose.** Roshan offers cognitive practice activities for general
 wellbeing. It does not diagnose, treat or cure any condition and is not a substitute for
