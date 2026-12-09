@@ -1,8 +1,8 @@
 {
-  "name": "roshan",
+  "name": "zehnrahh",
   "version": "1.0.0",
   "private": true,
-  "description": "Roshan — everyday cognitive practice activities, packaged for Android with Capacitor",
+  "description": "ZehnRahh — everyday cognitive practice activities, packaged for Android with Capacitor",
   "scripts": {
     "test": "cd tests && node smoke.js",
     "sync": "cap sync android",

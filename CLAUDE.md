@@ -1,11 +1,11 @@
-# Roshan — working brief for Claude Code
+# ZehnRahh — working brief for Claude Code
 
-Read this first. It tells you what Roshan is, what state it is in, what to build,
+Read this first. It tells you what ZehnRahh is, what state it is in, what to build,
 and the rules that must not be broken. `docs/` has the detail.
 
 ## What this is
 
-Roshan is a cognitive rehabilitation app for **older adults recovering from stroke**,
+ZehnRahh is a cognitive rehabilitation app for **older adults recovering from stroke**,
 built for a Pakistani clinical context. It is a university group project (TAT-1, Group 03)
 produced with occupational therapy students, and it is intended to demonstrate
 occupation-based rehabilitation: practising thinking skills through familiar everyday
@@ -42,7 +42,7 @@ if the user asks for more than shipping.
 ## Rules that must not be broken
 
 **Never make medical claims.** Not in the app, not in the store listing, not in
-screenshots. Never say Roshan diagnoses, treats, cures, rehabilitates or improves any
+screenshots. Never say ZehnRahh diagnoses, treats, cures, rehabilitates or improves any
 condition. Say it offers *cognitive practice activities*. This is the single commonest
 reason health-adjacent apps get rejected. The in-app disclaimer appears on **both** the
 home screen and the Guide screen — keep both — and the Play Console **Health apps

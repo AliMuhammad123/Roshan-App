@@ -9,10 +9,10 @@ is fine. Describing *what it will do to you* is not.
 ## App name
 
 ```
-Roshan — Daily Living Activities
+ZehnRahh — Daily Activities
 ```
 
-Alternatives if taken: `Roshan: Everyday Thinking Activities`, `Roshan Daily Skills`.
+Alternatives if taken: `ZehnRahh: Everyday Thinking Activities`, `ZehnRahh Daily Skills`.
 30 characters maximum.
 
 ## Short description (80 characters max)
@@ -24,7 +24,7 @@ Everyday activities that practise routine, shopping, routes and home safety.
 ## Full description (4000 characters max)
 
 ```
-Roshan offers four simple, familiar activities that give your thinking skills a gentle
+ZehnRahh offers four simple, familiar activities that give your thinking skills a gentle
 daily workout — built around ordinary life at home rather than abstract puzzles.
 
 Designed with occupational therapy students for a Pakistani setting, the activities use
@@ -65,12 +65,12 @@ BUILT TO BE EASY TO USE
 
 PRIVACY
 
-Roshan collects nothing. There are no accounts, no adverts, no trackers and no internet
+ZehnRahh collects nothing. There are no accounts, no adverts, no trackers and no internet
 connection required. Your session stays on your device.
 
 PLEASE NOTE
 
-Roshan offers cognitive practice activities for general wellbeing. It does not diagnose,
+ZehnRahh offers cognitive practice activities for general wellbeing. It does not diagnose,
 treat or cure any condition, and it is not a substitute for assessment and treatment by
 a qualified occupational therapist or doctor. Always follow the advice of your own
 healthcare professional.

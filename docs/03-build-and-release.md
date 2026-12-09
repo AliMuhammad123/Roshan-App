@@ -23,8 +23,8 @@ Google Play rejects for new apps and updates since 31 August 2026.
 ## 1. Scaffold
 
 ```bash
-npm create @capacitor/app roshan-android
-cd roshan-android
+npm create @capacitor/app zehnrahh-android
+cd zehnrahh-android
 npm install
 ```
 
@@ -39,8 +39,8 @@ Set in `capacitor.config.json`:
 
 ```json
 {
-  "appId": "pk.edu.yourinstitute.roshan",
-  "appName": "Roshan",
+  "appId": "pk.edu.yourinstitute.zehnrahh",
+  "appName": "ZehnRahh",
   "webDir": "www",
   "android": { "allowMixedContent": false },
   "server": { "androidScheme": "https" }
@@ -98,11 +98,11 @@ Set the splash background to `#5B3DF5` in `res/values/styles.xml`.
 ## 5. Signing key
 
 ```bash
-keytool -genkey -v -keystore roshan.keystore \
-  -alias roshan -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkey -v -keystore zehnrahh.keystore \
+  -alias zehnrahh -keyalg RSA -keysize 2048 -validity 10000
 ```
 
-**Back up `roshan.keystore` and both passwords somewhere you will still have in two
+**Back up `zehnrahh.keystore` and both passwords somewhere you will still have in two
 years.** Google Drive, email to yourself, a USB stick, all three. If this file is lost
 the app can never be updated and would have to be republished as a brand new listing
 with a new package ID and zero installs.
@@ -111,9 +111,9 @@ Store the credentials in `android/keystore.properties`, and add that file to
 `.gitignore` — never commit it:
 
 ```properties
-storeFile=../../roshan.keystore
+storeFile=../../zehnrahh.keystore
 storePassword=…
-keyAlias=roshan
+keyAlias=zehnrahh
 keyPassword=…
 ```
 

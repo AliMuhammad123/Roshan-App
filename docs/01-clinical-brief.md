@@ -90,5 +90,5 @@ unsafe objects in a familiar home environment. Task flow: SCAN → FIND → DECI
 
 Every result screen ends with a note that interprets independence rather than just score,
 and recommends grading up or down based on cues used and attempts taken. The Progress
-screen aggregates cognitive domains across the session. This is what makes Roshan read as
+screen aggregates cognitive domains across the session. This is what makes ZehnRahh read as
 a clinical tool rather than a game, and it is the part examiners will look at.

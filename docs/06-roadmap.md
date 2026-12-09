@@ -46,7 +46,7 @@ memory being erased on close becomes untrue and must be rewritten.
 
 A share button on the result and progress screens that produces a plain text or PDF
 summary, handed to the OS share sheet via the Capacitor Share plugin. This is what turns
-Roshan from a game into something that generates a clinical record, and it is cheap to
+ZehnRahh from a game into something that generates a clinical record, and it is cheap to
 build.
 
 ## 4. Replace emoji with custom SVG icons

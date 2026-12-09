@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      HAS_KEYSTORE: ${{ secrets.ROSHAN_KEYSTORE_BASE64 != '' }}
+      HAS_KEYSTORE: ${{ secrets.ZEHNRAHH_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -44,27 +44,27 @@ jobs:
 
       - name: Restore release keystore
         if: env.HAS_KEYSTORE == 'true'
-        run: echo "${{ secrets.ROSHAN_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/roshan.keystore"
+        run: echo "${{ secrets.ZEHNRAHH_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/zehnrahh.keystore"
 
       - name: Signed release AAB and APK
         if: env.HAS_KEYSTORE == 'true'
         working-directory: android
         env:
-          ROSHAN_KEYSTORE_PATH: ${{ runner.temp }}/roshan.keystore
-          ROSHAN_KEYSTORE_PASSWORD: ${{ secrets.ROSHAN_KEYSTORE_PASSWORD }}
-          ROSHAN_KEY_ALIAS: ${{ secrets.ROSHAN_KEY_ALIAS }}
-          ROSHAN_KEY_PASSWORD: ${{ secrets.ROSHAN_KEY_PASSWORD }}
+          ZEHNRAHH_KEYSTORE_PATH: ${{ runner.temp }}/zehnrahh.keystore
+          ZEHNRAHH_KEYSTORE_PASSWORD: ${{ secrets.ZEHNRAHH_KEYSTORE_PASSWORD }}
+          ZEHNRAHH_KEY_ALIAS: ${{ secrets.ZEHNRAHH_KEY_ALIAS }}
+          ZEHNRAHH_KEY_PASSWORD: ${{ secrets.ZEHNRAHH_KEY_PASSWORD }}
         run: ./gradlew --no-daemon bundleRelease assembleRelease
 
       - uses: actions/upload-artifact@v4
         with:
-          name: roshan-debug-apk
+          name: zehnrahh-debug-apk
           path: android/app/build/outputs/apk/debug/*.apk
 
       - uses: actions/upload-artifact@v4
         if: env.HAS_KEYSTORE == 'true'
         with:
-          name: roshan-release
+          name: zehnrahh-release
           path: |
             android/app/build/outputs/bundle/release/*.aab
             android/app/build/outputs/apk/release/*.apk

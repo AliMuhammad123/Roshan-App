@@ -14,7 +14,7 @@ this out of the medical-device category.
 
 | Field | Answer |
 |---|---|
-| App name | `Roshan — Daily Living Activities` |
+| App name | `ZehnRahh — Daily Activities` *(27 chars; Play's limit is 30)* |
 | Default language | English (United Kingdom) — or English (United States) |
 | App or game | **App** |
 | Free or paid | **Free** (cannot be changed to paid later) |
@@ -27,7 +27,7 @@ this out of the medical-device category.
 **App name** (30 char max)
 
 ```
-Roshan — Daily Living Activities
+ZehnRahh — Daily Activities
 ```
 
 **Short description** (80 char max)
@@ -39,7 +39,7 @@ Everyday activities that practise routine, shopping, routes and home safety.
 **Full description** (4000 char max)
 
 ```
-Roshan offers four simple, familiar activities that give your thinking skills a gentle
+ZehnRahh offers four simple, familiar activities that give your thinking skills a gentle
 daily workout — built around ordinary life at home rather than abstract puzzles.
 
 Designed with occupational therapy students for a Pakistani setting, the activities use
@@ -80,12 +80,12 @@ BUILT TO BE EASY TO USE
 
 PRIVACY
 
-Roshan collects nothing. There are no accounts, no adverts, no trackers and no internet
+ZehnRahh collects nothing. There are no accounts, no adverts, no trackers and no internet
 connection required. Your session stays on your device.
 
 PLEASE NOTE
 
-Roshan offers cognitive practice activities for general wellbeing. It does not diagnose,
+ZehnRahh offers cognitive practice activities for general wellbeing. It does not diagnose,
 treat or cure any condition, and it is not a substitute for assessment and treatment by
 a qualified occupational therapist or doctor. Always follow the advice of your own
 healthcare professional.
@@ -173,7 +173,7 @@ Expected result: Everyone / PEGI 3.
 
 **Release name:** `1.0.0 (1)`
 
-**App bundle:** `app-release.aab` from the `roshan-release` artifact
+**App bundle:** `app-release.aab` from the `zehnrahh-release` artifact
 
 **Release notes** (`<en-GB>` or whichever language you chose):
 
@@ -201,7 +201,7 @@ Dashboard → **Apply for production access**. You will be asked how you ran the
 test and what you learned. A truthful answer is fine, for example:
 
 ```
-Roshan was tested by 16 testers over 14 days, including the project group,
+ZehnRahh was tested by 16 testers over 14 days, including the project group,
 family members and occupational therapy students at our university. Testers
 used all four activities across all three difficulty levels on a range of
 Android phones.

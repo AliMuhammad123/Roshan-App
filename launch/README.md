@@ -39,7 +39,7 @@ bash launch/keystore-setup.sh
 The script finds `keytool` even if it is only bundled inside Android Studio. If
 you would rather not use the command line at all, Android Studio does the same
 job: **Build → Generate Signed App Bundle / APK → Android App Bundle → Create
-new…**, saving as `roshan.keystore` with key alias `roshan`.
+new…**, saving as `zehnrahh.keystore` with key alias `zehnrahh`.
 
 Back it up in three places before you carry on. Lose this file and the app can
 never be updated.
@@ -47,7 +47,7 @@ never be updated.
 **4. Add four GitHub secrets and build** · 10 minutes
 
 The script prints exactly what to paste. Then Actions → Android build → Run
-workflow → download the `roshan-release` artifact. The `.aab` inside goes to Play.
+workflow → download the `zehnrahh-release` artifact. The `.aab` inside goes to Play.
 
 **5. Fill in the Console** · about an hour
 
@@ -75,6 +75,6 @@ department is worth sending before you start.
 
 ## Meanwhile
 
-The debug APK from Actions → Android build → `roshan-debug-apk` installs on any
+The debug APK from Actions → Android build → `zehnrahh-debug-apk` installs on any
 phone with no account and no waiting. That's what to use for any demo, viva or
 presentation happening before the listing goes live.

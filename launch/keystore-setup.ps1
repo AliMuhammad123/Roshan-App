@@ -1,5 +1,5 @@
 <#
-  Creates the Roshan app signing key, once, on your own computer. Windows version.
+  Creates the ZehnRahh app signing key, once, on your own computer. Windows version.
 
     powershell -ExecutionPolicy Bypass -File launch\keystore-setup.ps1
 
@@ -12,16 +12,16 @@
 
 $ErrorActionPreference = 'Stop'
 
-$Keystore = 'roshan.keystore'
-$Alias    = 'roshan'
+$Keystore = 'zehnrahh.keystore'
+$Alias    = 'zehnrahh'
 
 function Die($m) { Write-Host $m -ForegroundColor Red; exit 1 }
 
 # --- checks -----------------------------------------------------------------
 
 if (-not (Test-Path 'package.json') -or
-    -not (Select-String -Path 'package.json' -Pattern '"name": "roshan"' -Quiet)) {
-  Die 'Run this from the root of the Roshan repo (the folder with package.json).'
+    -not (Select-String -Path 'package.json' -Pattern '"name": "zehnrahh"' -Quiet)) {
+  Die 'Run this from the root of the ZehnRahh repo (the folder with package.json).'
 }
 
 if (Test-Path $Keystore) {
@@ -101,13 +101,13 @@ Write-Host 'Next: add four secrets on GitHub' -ForegroundColor Cyan
 Write-Host ''
 Write-Host '  Repo > Settings > Secrets and variables > Actions > New repository secret'
 Write-Host ''
-Write-Host "    ROSHAN_KEYSTORE_BASE64     the contents of $Out (paste the whole line)"
-Write-Host '    ROSHAN_KEYSTORE_PASSWORD   the password you just chose'
-Write-Host '    ROSHAN_KEY_ALIAS           roshan'
-Write-Host '    ROSHAN_KEY_PASSWORD        the same password, unless you set a different one'
+Write-Host "    ZEHNRAHH_KEYSTORE_BASE64     the contents of $Out (paste the whole line)"
+Write-Host '    ZEHNRAHH_KEYSTORE_PASSWORD   the password you just chose'
+Write-Host '    ZEHNRAHH_KEY_ALIAS           zehnrahh'
+Write-Host '    ZEHNRAHH_KEY_PASSWORD        the same password, unless you set a different one'
 Write-Host ''
 Write-Host 'Then: Actions > Android build > Run workflow.'
-Write-Host "When it finishes, download the 'roshan-release' artifact. The .aab inside is"
+Write-Host "When it finishes, download the 'zehnrahh-release' artifact. The .aab inside is"
 Write-Host 'what you upload to Play.'
 
 @'
@@ -115,7 +115,7 @@ Write-Host 'what you upload to Play.'
 ------------------------------------------------------------------------------
 BACK IT UP NOW, BEFORE YOU CARRY ON
 
-Copy roshan.keystore AND the password to three separate places, for example:
+Copy zehnrahh.keystore AND the password to three separate places, for example:
 
   [ ] Google Drive or OneDrive (a private folder)
   [ ] Emailed to yourself, with the password in a different email
@@ -125,7 +125,7 @@ If someone else in the group may need to publish an update one day, make sure
 at least one other person has a copy too.
 
 Both of these files are already in .gitignore and must never be committed:
-  roshan.keystore
+  zehnrahh.keystore
   keystore-base64.txt
 
 Delete keystore-base64.txt once the GitHub secret is saved.

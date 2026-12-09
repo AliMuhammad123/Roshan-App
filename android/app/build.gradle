@@ -1,21 +1,21 @@
 apply plugin: 'com.android.application'
 
 // Release signing. Locally: android/keystore.properties (never committed).
-// CI: ROSHAN_KEYSTORE_PATH, ROSHAN_KEYSTORE_PASSWORD, ROSHAN_KEY_ALIAS, ROSHAN_KEY_PASSWORD.
+// CI: ZEHNRAHH_KEYSTORE_PATH, ZEHNRAHH_KEYSTORE_PASSWORD, ZEHNRAHH_KEY_ALIAS, ZEHNRAHH_KEY_PASSWORD.
 def keystoreProps = new Properties()
 def keystorePropsFile = rootProject.file('keystore.properties')
 if (keystorePropsFile.exists()) {
     keystorePropsFile.withInputStream { keystoreProps.load(it) }
 }
 def signingValue = { String prop, String env -> keystoreProps.getProperty(prop) ?: System.getenv(env) }
-def releaseStoreFile = signingValue('storeFile', 'ROSHAN_KEYSTORE_PATH')
+def releaseStoreFile = signingValue('storeFile', 'ZEHNRAHH_KEYSTORE_PATH')
 def hasReleaseSigning = releaseStoreFile != null && file(releaseStoreFile).exists()
 
 android {
-    namespace = "pk.roshan.app"
+    namespace = "pk.zehnrahh.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "pk.roshan.app"
+        applicationId "pk.zehnrahh.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // Bump versionCode by one for every Play upload; it can never go down.
@@ -32,9 +32,9 @@ android {
         if (hasReleaseSigning) {
             release {
                 storeFile file(releaseStoreFile)
-                storePassword signingValue('storePassword', 'ROSHAN_KEYSTORE_PASSWORD')
-                keyAlias signingValue('keyAlias', 'ROSHAN_KEY_ALIAS')
-                keyPassword signingValue('keyPassword', 'ROSHAN_KEY_PASSWORD')
+                storePassword signingValue('storePassword', 'ZEHNRAHH_KEYSTORE_PASSWORD')
+                keyAlias signingValue('keyAlias', 'ZEHNRAHH_KEY_ALIAS')
+                keyPassword signingValue('keyPassword', 'ZEHNRAHH_KEY_PASSWORD')
             }
         }
     }

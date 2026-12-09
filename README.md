@@ -1,4 +1,4 @@
-# Roshan
+# ZehnRahh
 
 Cognitive rehabilitation activities for older adults recovering from stroke, designed for
 a Pakistani clinical context. Four everyday activities, three graded levels each.
@@ -47,7 +47,7 @@ Expected: twelve passing lines and `EVERY LEVEL COMPLETABLE`.
 
 ## Android
 
-Capacitor project in `android/` (`pk.roshan.app`, target SDK 36). CI builds it on every
+Capacitor project in `android/` (`pk.zehnrahh.app`, target SDK 36). CI builds it on every
 push: `.github/workflows/android.yml`.
 
 ```bash
@@ -61,6 +61,6 @@ Store graphics and screenshots are in `store/`. **What remains to go live is in
 
 ## A note on claims
 
-Roshan offers cognitive practice activities. It does not diagnose, treat or cure any
+ZehnRahh offers cognitive practice activities. It does not diagnose, treat or cure any
 condition and does not replace a qualified occupational therapist. Keep that framing
 everywhere, including the store listing.

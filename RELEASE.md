@@ -1,6 +1,6 @@
-# Launch checklist — Roshan on Google Play
+# Launch checklist — ZehnRahh on Google Play
 
-Package ID: **`pk.roshan.app`** (permanent). Target/compile SDK 36, min SDK 24.
+Package ID: **`pk.zehnrahh.app`** (permanent). Target/compile SDK 36, min SDK 24.
 
 Everything in the repo is done: Android project, icons, splash, portrait lock, signing
 config, CI build, store screenshots, store copy. What's left needs your Google account,
@@ -12,7 +12,7 @@ your money or your keystore, so only you can do it.
 
 ## 1. Get the APK now (no account needed)
 
-GitHub → Actions → **Android build** → latest run → download `roshan-debug-apk`.
+GitHub → Actions → **Android build** → latest run → download `zehnrahh-debug-apk`.
 Install on any phone (allow "unknown sources"). Good for the midterm demo / WhatsApp.
 
 ## 2. Create the signing key (once, on your own machine)
@@ -29,22 +29,22 @@ bash launch/keystore-setup.sh                                        # macOS / L
 Or by hand:
 
 ```bash
-keytool -genkey -v -keystore roshan.keystore -alias roshan -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkey -v -keystore zehnrahh.keystore -alias zehnrahh -keyalg RSA -keysize 2048 -validity 10000
 ```
 
-Back up `roshan.keystore` + both passwords in three places. Lose it and the app can never
+Back up `zehnrahh.keystore` + both passwords in three places. Lose it and the app can never
 be updated. Never commit it.
 
 Then add four repository secrets (GitHub → Settings → Secrets and variables → Actions):
 
 | Secret | Value |
 |---|---|
-| `ROSHAN_KEYSTORE_BASE64` | output of `base64 -w0 roshan.keystore` |
-| `ROSHAN_KEYSTORE_PASSWORD` | keystore password |
-| `ROSHAN_KEY_ALIAS` | `roshan` |
-| `ROSHAN_KEY_PASSWORD` | key password |
+| `ZEHNRAHH_KEYSTORE_BASE64` | output of `base64 -w0 zehnrahh.keystore` |
+| `ZEHNRAHH_KEYSTORE_PASSWORD` | keystore password |
+| `ZEHNRAHH_KEY_ALIAS` | `zehnrahh` |
+| `ZEHNRAHH_KEY_PASSWORD` | key password |
 
-Re-run the workflow → it now also produces `roshan-release` with `app-release.aab`
+Re-run the workflow → it now also produces `zehnrahh-release` with `app-release.aab`
 (for Play) and a signed `app-release.apk`.
 
 Local alternative: copy `android/keystore.properties.example` to `keystore.properties`,
@@ -61,7 +61,7 @@ fill it in, then `npm run aab` (needs Android Studio / SDK 36).
 1. Register at play.google.com/console — $25 one-time, card with international
    transactions enabled, CNIC verification takes a few days. (If the university registers
    an **organization** account with a D-U-N-S number, step 5 is skipped.)
-2. Create app → name `Roshan — Daily Living Activities`, App, Free.
+2. Create app → name `ZehnRahh — Daily Activities`, App, Free.
 3. Store listing → text from `docs/04-play-store-listing.md`; graphics from `store/`:
    `icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/1-…9-*.png` in order.
 4. App content — answers are in `docs/04-play-store-listing.md`:

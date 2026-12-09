@@ -24,7 +24,7 @@ Android phone. Emulators do not count. One account per person.
 1. Play Console → **Testing → Closed testing → Create track** (or use the default).
 2. Upload `app-release.aab`.
 3. **Testers** tab → create an email list → paste all the Gmail addresses.
-4. Copy the **opt-in link** (looks like `https://play.google.com/apps/testing/pk.roshan.app`).
+4. Copy the **opt-in link** (looks like `https://play.google.com/apps/testing/pk.zehnrahh.app`).
 5. Send that link with one of the messages below.
 
 Collect the addresses *before* you set the track up — chasing people for Gmail
@@ -37,7 +37,7 @@ addresses one at a time is what makes this take a week longer than it should.
 > Assalam o Alaikum — I need a small favour, about 10 minutes total over the next
 > two weeks.
 >
-> I've built an app called Roshan for my university project. It's four simple
+> I've built an app called ZehnRahh for my university project. It's four simple
 > everyday activities — putting a daily routine in order, shopping within a
 > budget, remembering a route, and spotting unsafe things around the house. It
 > was designed with occupational therapy students for older adults.
@@ -48,7 +48,7 @@ addresses one at a time is what makes this take a week longer than it should.
 > What you need to do:
 > 1. Send me the Gmail address you use on your Android phone
 > 2. I'll send you a link — tap it and press "Become a tester"
-> 3. Install Roshan from the Play Store
+> 3. Install ZehnRahh from the Play Store
 > 4. Open it a few times over the next two weeks and try the activities
 >
 > **Please don't uninstall it before I tell you we're done** — if people drop out,
@@ -63,7 +63,7 @@ wording to how you actually talk.
 
 > Assalam o Alaikum! Aap se chhoti si help chahiye — do hafton mein bas 10 minute.
 >
-> Maine apne university project ke liye ek app banayi hai, "Roshan". Is mein chaar
+> Maine apne university project ke liye ek app banayi hai, "ZehnRahh". Is mein chaar
 > aasan rozmarra activities hain — din ke kaam tarteeb mein lagana, budget mein
 > bazaar se saudа lena, rasta yaad rakhna, aur ghar mein ghalat ya khatarnak cheezein
 > dhoondna. Ye occupational therapy students ke saath milkar, baron ke liye banayi gayi hai.
@@ -73,7 +73,7 @@ wording to how you actually talk.
 > Aap ko bas itna karna hai:
 > 1. Apna Gmail address bhejein jo Android phone par use karte hain
 > 2. Main aap ko link bhejunga — us par "Become a tester" dabayein
-> 3. Play Store se Roshan install karein
+> 3. Play Store se ZehnRahh install karein
 > 4. Do hafton mein thodi dair kholein aur activities try karein
 >
 > **Jab tak main na kahun, app uninstall na karein** — warna 14 din dobara shuru ho jayenge.
@@ -126,7 +126,7 @@ only counts while you have 12 or more.
 
 ## Reminder to send halfway through
 
-> Quick reminder about Roshan — we're a week in, one more to go. If you have five
+> Quick reminder about ZehnRahh — we're a week in, one more to go. If you have five
 > minutes, please open it and try an activity you haven't done yet. And please
 > don't uninstall it yet. Thank you!
 

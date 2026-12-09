@@ -22,14 +22,14 @@ Update the "Last updated" date whenever the policy changes.
 
 ## Policy text
 
-**Roshan — Privacy Policy**
+**ZehnRahh — Privacy Policy**
 
 Last updated: 3 December 2026
 
-**The short version.** Roshan does not collect any personal data. There are no accounts,
+**The short version.** ZehnRahh does not collect any personal data. There are no accounts,
 no sign-up, no adverts and no analytics. The app works entirely offline.
 
-**Information we collect.** None. Roshan does not ask for your name, email address,
+**Information we collect.** None. ZehnRahh does not ask for your name, email address,
 phone number, date of birth, location, contacts, photos or any other personal
 information. We have no servers and no database.
 
@@ -39,17 +39,17 @@ progress screen. This information is erased as soon as you close the app. It is 
 written to permanent storage, never leaves your device, and is never visible to us or to
 anyone else.
 
-**Permissions.** Roshan requests no Android permissions. It does not use the internet,
+**Permissions.** ZehnRahh requests no Android permissions. It does not use the internet,
 the camera, the microphone, location, storage or contacts.
 
-**Health information.** Roshan does not collect, store or transmit any health
+**Health information.** ZehnRahh does not collect, store or transmit any health
 information. The activities in the app are general wellbeing exercises. Nothing you do
 in the app is recorded or reported anywhere.
 
-**Children.** Roshan is designed for adults and is not directed at children under 13.
+**Children.** ZehnRahh is designed for adults and is not directed at children under 13.
 We do not knowingly collect information from anyone, of any age.
 
-**Third parties.** Roshan contains no advertising networks, no analytics software and no
+**Third parties.** ZehnRahh contains no advertising networks, no analytics software and no
 third-party trackers. No data is shared with anyone, because no data is collected.
 
 **Changes to this policy.** If this policy changes, the revised version will be posted
@@ -57,6 +57,6 @@ on this page with a new "Last updated" date.
 
 **Contact.** Questions about this policy can be sent to Rahimramzan33@gmail.com.
 
-**A note on the app's purpose.** Roshan offers cognitive practice activities for general
+**A note on the app's purpose.** ZehnRahh offers cognitive practice activities for general
 wellbeing. It does not diagnose, treat or cure any condition and is not a substitute for
 assessment and treatment by a qualified occupational therapist or doctor.

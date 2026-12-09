@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Roshan — Daily Living Activities</title>
+<title>ZehnRahh — Daily Activities</title>
 <style>
 /* Plus Jakarta Sans, self-hosted (SIL OFL, see fonts/OFL.txt). Variable font: one file covers 500–800. */
 @font-face{ font-family:"Plus Jakarta Sans"; font-style:normal; font-weight:200 800; font-display:swap;
@@ -428,7 +428,7 @@ p{ margin:0 0 16px; max-width:34em; }
 
   <header class="appbar">
     <button class="iconbtn" id="backBtn" style="display:none" aria-label="Go back">‹</button>
-    <span class="title" id="barTitle">Roshan</span>
+    <span class="title" id="barTitle">ZehnRahh</span>
     <div class="spacer"></div>
     <button class="iconbtn wide" id="textToggle" aria-pressed="false" title="Use bigger text">Aa</button>
   </header>
@@ -455,14 +455,14 @@ p{ margin:0 0 16px; max-width:34em; }
         <span class="gi" aria-hidden="true">?</span>
         <span class="gt">
           <b>New here?</b>
-          <span>How Roshan works, plus notes for carers and therapists</span>
+          <span>How ZehnRahh works, plus notes for carers and therapists</span>
         </span>
         <span class="go" aria-hidden="true">›</span>
       </button>
 
       <div class="disclaimer">
         <b>Please read</b>
-        Roshan offers cognitive practice activities for general wellbeing. It does not diagnose, treat or cure any condition, and it is not a substitute for assessment and treatment by a qualified occupational therapist or doctor.
+        ZehnRahh offers cognitive practice activities for general wellbeing. It does not diagnose, treat or cure any condition, and it is not a substitute for assessment and treatment by a qualified occupational therapist or doctor.
       </div>
       <p class="tiny" style="margin-top:18px">TAT-1 group project. Occupation-based cognitive practice activities, designed with occupational therapy students for older adults.</p>
     </section>
@@ -550,7 +550,7 @@ p{ margin:0 0 16px; max-width:34em; }
 
     <!-- ============ GUIDE ============ -->
     <section class="screen" id="s-guide">
-      <h1>How to use Roshan</h1>
+      <h1>How to use ZehnRahh</h1>
       <p class="lede" style="margin-bottom:22px">A short guide for anyone using the app, and for the people helping them.</p>
 
       <p class="eyebrow">Five things worth knowing</p>
@@ -598,7 +598,7 @@ p{ margin:0 0 16px; max-width:34em; }
       <div class="gitem">
         <button class="gq"><span class="gi" aria-hidden="true">✅</span><span class="gt">If you get something wrong</span><span class="gc" aria-hidden="true">›</span></button>
         <div class="ga">
-          <p>Roshan never simply tells you that you are wrong.</p>
+          <p>ZehnRahh never simply tells you that you are wrong.</p>
           <ul>
             <li>Anything <b>green</b> is in the right place. Leave it alone.</li>
             <li>Anything <b>red</b> needs moving. Tap it to take it out and try it somewhere else.</li>
@@ -611,7 +611,7 @@ p{ margin:0 0 16px; max-width:34em; }
       <div class="gitem">
         <button class="gq"><span class="gi" aria-hidden="true">👥</span><span class="gt">For family and carers</span><span class="gc" aria-hidden="true">›</span></button>
         <div class="ga">
-          <p>If you are sitting with someone while they use Roshan:</p>
+          <p>If you are sitting with someone while they use ZehnRahh:</p>
           <ul>
             <li><b>Let them hold the phone.</b> Doing the tapping is part of the exercise.</li>
             <li><b>Point them to the Hint button instead of giving the answer.</b> Reaching it themselves is worth far more than getting it right quickly.</li>
@@ -632,14 +632,14 @@ p{ margin:0 0 16px; max-width:34em; }
             <li>The <b>Progress</b> tab aggregates the cognitive domains touched across the whole session.</li>
             <li>Time taken is recorded and shown to you, but is never used against the patient during a task.</li>
           </ul>
-          <p class="flagbox">Scores are kept only until the app is closed. Write down or photograph the therapist note before you close Roshan.</p>
+          <p class="flagbox">Scores are kept only until the app is closed. Write down or photograph the therapist note before you close ZehnRahh.</p>
         </div>
       </div>
 
       <div class="gitem">
         <button class="gq"><span class="gi" aria-hidden="true">💬</span><span class="gt">Common questions</span><span class="gc" aria-hidden="true">›</span></button>
         <div class="ga">
-          <p><b>Does it need the internet?</b> No. Roshan works completely offline, everywhere.</p>
+          <p><b>Does it need the internet?</b> No. ZehnRahh works completely offline, everywhere.</p>
           <p><b>Does it save my scores?</b> Not yet. Your scores stay until you close the app, then they clear.</p>
           <p><b>Is any of my information collected?</b> None at all. There is no account, no sign-up, no adverts and nothing is sent anywhere.</p>
           <p><b>Do I have to do them in order?</b> No. Any activity, any level, any time.</p>
@@ -649,7 +649,7 @@ p{ margin:0 0 16px; max-width:34em; }
 
       <div class="disclaimer">
         <b>Please read</b>
-        Roshan offers cognitive practice activities for general wellbeing. It does not diagnose, treat or cure any condition, and it is not a substitute for assessment and treatment by a qualified occupational therapist or doctor.
+        ZehnRahh offers cognitive practice activities for general wellbeing. It does not diagnose, treat or cure any condition, and it is not a substitute for assessment and treatment by a qualified occupational therapist or doctor.
       </div>
     </section>
 
@@ -1042,7 +1042,7 @@ function show(id){
   $("#navbar").classList.toggle("on", navScreens.includes(id));
   $$("#navbar button").forEach(b => b.classList.toggle("sel", b.dataset.nav === id));
   $("#backBtn").style.display = navScreens.includes(id) ? "none" : "grid";
-  $("#barTitle").textContent = navScreens.includes(id) ? "Roshan" : act().name;
+  $("#barTitle").textContent = navScreens.includes(id) ? "ZehnRahh" : act().name;
   if (id === "s-progress") renderProgress();
   if (id === "s-home") renderHome();
   if (id === "s-guide") renderGuide();

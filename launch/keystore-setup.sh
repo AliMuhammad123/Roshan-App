@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Creates the Roshan app signing key, once, on your own computer.
+# Creates the ZehnRahh app signing key, once, on your own computer.
 #
 #   bash launch/keystore-setup.sh
 #
@@ -12,8 +12,8 @@
 
 set -euo pipefail
 
-KEYSTORE="roshan.keystore"
-ALIAS="roshan"
+KEYSTORE="zehnrahh.keystore"
+ALIAS="zehnrahh"
 
 bold() { printf '\033[1m%s\033[0m\n' "$1"; }
 warn() { printf '\033[33m%s\033[0m\n' "$1"; }
@@ -21,8 +21,8 @@ die()  { printf '\033[31m%s\033[0m\n' "$1" >&2; exit 1; }
 
 # --- checks -----------------------------------------------------------------
 
-[ -f "package.json" ] && grep -q '"name": "roshan"' package.json \
-  || die "Run this from the root of the Roshan repo (the folder with package.json)."
+[ -f "package.json" ] && grep -q '"name": "zehnrahh"' package.json \
+  || die "Run this from the root of the ZehnRahh repo (the folder with package.json)."
 
 command -v keytool >/dev/null 2>&1 \
   || die "keytool not found. Install a JDK (Temurin 21 or Android Studio) and try again."
@@ -75,13 +75,13 @@ bold "Next: add four secrets on GitHub"
 echo
 echo "  Repo -> Settings -> Secrets and variables -> Actions -> New repository secret"
 echo
-echo "    ROSHAN_KEYSTORE_BASE64     the contents of $OUT (paste the whole line)"
-echo "    ROSHAN_KEYSTORE_PASSWORD   the password you just chose"
-echo "    ROSHAN_KEY_ALIAS           roshan"
-echo "    ROSHAN_KEY_PASSWORD        the same password, unless you set a different one"
+echo "    ZEHNRAHH_KEYSTORE_BASE64     the contents of $OUT (paste the whole line)"
+echo "    ZEHNRAHH_KEYSTORE_PASSWORD   the password you just chose"
+echo "    ZEHNRAHH_KEY_ALIAS           zehnrahh"
+echo "    ZEHNRAHH_KEY_PASSWORD        the same password, unless you set a different one"
 echo
 echo "Then: Actions -> Android build -> Run workflow."
-echo "When it finishes, download the 'roshan-release' artifact. The .aab inside is"
+echo "When it finishes, download the 'zehnrahh-release' artifact. The .aab inside is"
 echo "what you upload to Play."
 
 # --- backup checklist --------------------------------------------------------
@@ -91,7 +91,7 @@ cat <<'CHECKLIST'
 ------------------------------------------------------------------------------
 BACK IT UP NOW, BEFORE YOU CARRY ON
 
-Copy roshan.keystore AND the password to three separate places, for example:
+Copy zehnrahh.keystore AND the password to three separate places, for example:
 
   [ ] Google Drive or Dropbox (a private folder)
   [ ] Emailed to yourself, with the password in a different email
@@ -101,7 +101,7 @@ If someone else in the group may need to publish an update one day, make sure
 at least one other person has a copy too.
 
 Both of these files are already in .gitignore and must never be committed:
-  roshan.keystore
+  zehnrahh.keystore
   keystore-base64.txt
 
 Delete keystore-base64.txt once the GitHub secret is saved.

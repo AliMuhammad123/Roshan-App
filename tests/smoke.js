@@ -1,5 +1,5 @@
 /**
- * Roshan smoke test.
+ * ZehnRahh smoke test.
  *
  * Loads www/index.html in jsdom and plays every one of the twelve levels
  * perfectly. A perfect playthrough with no hints and no retries must score

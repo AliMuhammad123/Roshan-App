@@ -1,4 +1,4 @@
-package pk.roshan.app;
+package pk.zehnrahh.app;
 
 import com.getcapacitor.BridgeActivity;
 
